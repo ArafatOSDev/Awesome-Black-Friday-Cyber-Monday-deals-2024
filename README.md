@@ -122,6 +122,9 @@ Free 60 Days + 15% Off – All-in-one SEO toolkit.
 **[Asana](https://asana.com)**  
 25% Off – Simplify project management.  
 
+**[Taskade](https://www.taskade.com/pricing)**  
+30% Off first year (code CYBER) – Taskade Genesis builds hosted apps from one prompt; Taskade EVE runs agents in your workspace. New subscribers, yearly plans.  
+
 ---
 
 ### 🔍 **SEO & Marketing Tools**
